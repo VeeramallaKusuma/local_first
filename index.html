@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta name="description" content="LocalFirst - Offline Emergency Assistance App">
+  <title>LocalFirst - Emergency Assistance</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
+</head>
+<body>
+  <!-- Offline indicator -->
+  <div id="offline-banner" class="offline-banner hidden">
+    You're offline. Content may be limited.
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>LocalFirst</h1>
+    <p class="tagline" data-i18n="tagline">Emergency Assistance Offline</p>
+    <div class="header-actions">
+      <label for="language-select" class="sr-only" data-i18n="languageLabel">Language</label>
+      <select id="language-select" class="lang-select" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="te">తెలుగు</option>
+        <option value="hi">हिंदी</option>
+      </select>
+      <button id="dark-mode-toggle" class="icon-btn" aria-label="Toggle dark mode">🌙</button>
+      <button id="install-btn" class="btn btn-secondary hidden" aria-label="Install app" data-i18n="installApp">Install App</button>
+    </div>
+  </header>
+
+  <!-- Navigation Tabs -->
+  <nav class="tabs">
+    <button class="tab active" data-tab="firstaid" data-i18n="tabFirstAid">First Aid</button>
+    <button class="tab" data-tab="contacts" data-i18n="tabContacts">Contacts</button>
+    <button class="tab" data-tab="location" data-i18n="tabLocation">Location</button>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    
+    <!-- First Aid Section -->
+    <section id="firstaid-section" class="tab-content active">
+      <div class="search-box">
+        <input type="text" id="firstaid-search" placeholder="Search first aid guides..." aria-label="Search first aid" data-i18n-placeholder="searchPlaceholder">
+      </div>
+      <div id="firstaid-categories" class="categories"></div>
+      <div id="firstaid-guide" class="guide-detail hidden">
+        <button class="back-btn" id="back-to-categories" data-i18n="back">← Back</button>
+        <h2 id="guide-title"></h2>
+        <div id="guide-content"></div>
+      </div>
+    </section>
+
+    <!-- Emergency Contacts Section -->
+    <section id="contacts-section" class="tab-content">
+      <div class="contacts-header">
+        <h2 data-i18n="emergencyContacts">Emergency Contacts</h2>
+        <button id="add-contact-btn" class="btn btn-primary" data-i18n="addContact">+ Add Contact</button>
+      </div>
+      <div id="contacts-list" class="contacts-list"></div>
+      <div id="contact-form" class="contact-form hidden">
+        <h3 data-i18n="addEditContact">Add/Edit Contact</h3>
+        <input type="text" id="contact-name" placeholder="Name" required data-i18n-placeholder="namePlaceholder">
+        <input type="tel" id="contact-phone" placeholder="Phone Number" required data-i18n-placeholder="phonePlaceholder">
+        <input type="text" id="contact-notes" placeholder="Notes (optional)" data-i18n-placeholder="notesPlaceholder">
+        <div class="form-actions">
+          <button id="save-contact-btn" class="btn btn-primary" data-i18n="save">Save</button>
+          <button id="cancel-contact-btn" class="btn btn-secondary" data-i18n="cancel">Cancel</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location-section" class="tab-content">
+      <div class="location-card">
+        <h2 data-i18n="yourLocation">Your Location</h2>
+        <div id="location-status" class="location-status">Fetching location...</div>
+        <div id="location-coords" class="coords-display hidden">
+          <p><strong data-i18n="latitude">Latitude:</strong> <span id="lat-value"></span></p>
+          <p><strong data-i18n="longitude">Longitude:</strong> <span id="lng-value"></span></p>
+          <button id="copy-location-btn" class="btn btn-primary" data-i18n="copyLocation">Copy Location</button>
+          <a id="maps-link" href="#" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="openInMaps">Open in Maps</a>
+        </div>
+        <button id="refresh-location-btn" class="btn btn-primary" data-i18n="refreshLocation">Refresh Location</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- SOS Button (Optional Enhancement) -->
+  <button id="sos-btn" class="sos-btn" aria-label="SOS Emergency">SOS</button>
+
+  <script src="app.js"></script>
+</body>
+</html>

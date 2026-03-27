@@ -1,0 +1,88 @@
+[
+    {
+      "id": "burns",
+      "title": "Burns",
+      "description": "First aid for minor and major burns",
+      "warning": "For severe burns (larger than 3 inches, deep, or on face/hands), call emergency services immediately.",
+      "steps": [
+        "Stop the burning process - remove the person from the heat source",
+        "Remove any clothing or jewelry near the burn (unless stuck to skin)",
+        "Cool the burn under cool (not cold) running water for 10-20 minutes",
+        "Cover the burn with a sterile non-stick dressing or clean cloth",
+        "Do not apply ice, butter, or ointments to the burn",
+        "Give over-the-counter pain reliever if needed",
+        "Seek medical attention for burns larger than 3 inches or on sensitive areas"
+      ]
+    },
+    {
+      "id": "fractures",
+      "title": "Fractures (Broken Bones)",
+      "description": "How to stabilize a suspected fracture",
+      "warning": "Do not try to straighten or realign the bone. Seek immediate medical help.",
+      "steps": [
+        "Call for emergency help if the injury is severe",
+        "Stop any bleeding by applying gentle pressure with a clean cloth",
+        "Immobilize the injured area - do not move the person unless necessary",
+        "Apply ice wrapped in a cloth to reduce swelling (15-20 min at a time)",
+        "Elevate the injured limb if possible",
+        "Do not give food or drink in case surgery is needed"
+      ]
+    },
+    {
+      "id": "cpr",
+      "title": "CPR (Cardiopulmonary Resuscitation)",
+      "description": "Adult CPR when someone is unresponsive and not breathing",
+      "warning": "Only perform CPR if the person is unresponsive and not breathing normally. Call emergency services first.",
+      "steps": [
+        "Call emergency services (or have someone else call) immediately",
+        "Place the person on their back on a firm surface",
+        "Tilt head back, lift chin to open airway - check for breathing",
+        "If not breathing, give 30 chest compressions: center of chest, 2 inches deep, 100-120 per minute",
+        "Give 2 rescue breaths - pinch nose, seal mouth over theirs, breathe for 1 second",
+        "Continue 30 compressions and 2 breaths until help arrives or person responds"
+      ]
+    },
+    {
+      "id": "choking",
+      "title": "Choking (Heimlich Maneuver)",
+      "description": "Help someone who is choking",
+      "warning": "If the person can cough or speak, encourage them to keep coughing. Only perform Heimlich if they cannot breathe.",
+      "steps": [
+        "Ask 'Are you choking?' - if they nod, perform Heimlich",
+        "Stand behind the person, wrap arms around their waist",
+        "Make a fist with one hand, place thumb side above navel, below ribcage",
+        "Grasp fist with other hand, give quick upward thrusts",
+        "Repeat until object is dislodged or person becomes unresponsive",
+        "If unresponsive, begin CPR"
+      ]
+    },
+    {
+      "id": "bleeding",
+      "title": "Severe Bleeding",
+      "description": "Control severe bleeding from a wound",
+      "warning": "Call emergency services for severe bleeding. Wear gloves if available to prevent infection.",
+      "steps": [
+        "Call for emergency help",
+        "Apply direct pressure with a clean cloth or gauze on the wound",
+        "Keep pressure for at least 10-15 minutes - do not peek",
+        "If blood soaks through, add more cloth on top - do not remove first layer",
+        "Elevate the wounded area above heart level if possible",
+        "If bleeding does not stop, continue pressure until help arrives"
+      ]
+    },
+    {
+      "id": "heart-attack",
+      "title": "Heart Attack",
+      "description": "Signs and first aid for heart attack",
+      "warning": "Time is critical. Call emergency services immediately. Do not delay.",
+      "steps": [
+        "Call emergency services immediately",
+        "Have the person sit or lie down in a comfortable position",
+        "If they have prescribed nitroglycerin, help them take it",
+        "Give aspirin (325mg) if they are not allergic - have them chew it",
+        "Loosen tight clothing",
+        "Stay with the person and monitor their condition until help arrives",
+        "Be prepared to perform CPR if they become unresponsive"
+      ]
+    }
+  ]
